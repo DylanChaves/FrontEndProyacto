@@ -1,0 +1,261 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "usuario": "admin",
+      "email": "admin@fitgym.cr",
+      "contrasena": "admin123",
+      "rol": "admin",
+      "telefono": "+50670000000"
+    },
+    {
+      "id": "2",
+      "usuario": "coach_luisa",
+      "email": "luisa@fitgym.cr",
+      "contrasena": "coach123",
+      "rol": "coach",
+      "telefono": "+50670000001"
+    },
+    {
+      "id": "3",
+      "usuario": "coach_mario",
+      "email": "mario@fitgym.cr",
+      "contrasena": "coach123",
+      "rol": "coach",
+      "telefono": "+50670000002"
+    },
+    {
+      "id": "4",
+      "usuario": "cliente_ana",
+      "email": "ana@example.com",
+      "contrasena": "ana123",
+      "rol": "cliente",
+      "telefono": "+50670000003"
+    },
+    {
+      "id": "5",
+      "usuario": "cliente_diego",
+      "email": "diego@example.com",
+      "contrasena": "diego123",
+      "rol": "cliente",
+      "telefono": "+50670000004"
+    },
+    {
+      "id": "8385",
+      "nombre": "pepe",
+      "email": "pepe@fitgym.cr",
+      "telefono": "12233456",
+      "contrasena": "123456",
+      "rol": "cliente"
+    }
+  ],
+  "coaches": [
+    {
+      "id": "1",
+      "usuarioId": 2,
+      "nombre": "Luisa Ramírez",
+      "email": "luisa@fitgym.cr",
+      "especialidad": "Funcional y HIIT",
+      "experiencia_anios": 5,
+      "valoracion_promedio": 4.7
+    },
+    {
+      "id": "2",
+      "usuarioId": 3,
+      "nombre": "Mario Sánchez",
+      "email": "mario@fitgym.cr",
+      "especialidad": "Fuerza e Hipertrofia",
+      "experiencia_anios": 7,
+      "valoracion_promedio": 4.6
+    }
+  ],
+  "clases": [
+    {
+      "id": "1",
+      "titulo": "HIIT Mañanero",
+      "descripcion": "Sesión intensa de intervalos para quemar grasa.",
+      "inicio": "2025-10-02T13:00:00.000Z",
+      "fin": "2025-10-02T14:00:00.000Z",
+      "cupo": 10,
+      "ocupados": 4,
+      "coachId": 1,
+      "lugar": "Sala A"
+    },
+    {
+      "id": "2",
+      "titulo": "Fuerza Full Body",
+      "descripcion": "Rutina de cuerpo completo enfocada en fuerza.",
+      "inicio": "2025-10-02T15:30:00.000Z",
+      "fin": "2025-10-02T16:30:00.000Z",
+      "cupo": 12,
+      "ocupados": 5,
+      "coachId": 2,
+      "lugar": "Sala B"
+    },
+    {
+      "id": "3",
+      "titulo": "Movilidad & Core",
+      "descripcion": "Trabajo de movilidad articular y zona media.",
+      "inicio": "2025-10-03T12:00:00.000Z",
+      "fin": "2025-10-03T13:00:00.000Z",
+      "cupo": 8,
+      "ocupados": 3,
+      "coachId": 1,
+      "lugar": "Sala C"
+    },
+    {
+      "id": "4",
+      "titulo": "Hipertrofia Piernas",
+      "descripcion": "Enfoque en tren inferior con técnica guiada.",
+      "inicio": "2025-10-03T18:00:00.000Z",
+      "fin": "2025-10-03T19:15:00.000Z",
+      "cupo": 15,
+      "ocupados": 9,
+      "coachId": 2,
+      "lugar": "Sala B"
+    }
+  ],
+  "reservas": [
+    {
+      "id": "1",
+      "usuarioId": 4,
+      "claseId": 1,
+      "estado": "confirmada",
+      "fechaHora": "2025-10-01T14:20:00.000Z"
+    },
+    {
+      "id": "2",
+      "usuarioId": 5,
+      "claseId": 2,
+      "estado": "pendiente",
+      "fechaHora": "2025-10-01T15:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "usuarioId": 4,
+      "claseId": 4,
+      "estado": "cancelada",
+      "fechaHora": "2025-10-01T16:10:00.000Z"
+    },
+    {
+      "id": "61dc",
+      "usuarioId": "4",
+      "tituloClase": "HIIT Mañanero",
+      "descripcion": "Sesión intensa de intervalos para quemar grasa.",
+      "coachId": 1,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:21"
+    },
+    {
+      "id": "70fe",
+      "usuarioId": "4",
+      "tituloClase": "Fuerza Full Body",
+      "descripcion": "Rutina de cuerpo completo enfocada en fuerza.",
+      "coachId": 2,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:30"
+    },
+    {
+      "id": "9b4b",
+      "usuarioId": "4",
+      "tituloClase": "Fuerza Full Body",
+      "descripcion": "Rutina de cuerpo completo enfocada en fuerza.",
+      "coachId": 2,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:32"
+    },
+    {
+      "id": "1f2e",
+      "usuarioId": "4",
+      "tituloClase": "Fuerza Full Body",
+      "descripcion": "Rutina de cuerpo completo enfocada en fuerza.",
+      "coachId": 2,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:33"
+    },
+    {
+      "id": "4922",
+      "usuarioId": "4",
+      "tituloClase": "Fuerza Full Body",
+      "descripcion": "Rutina de cuerpo completo enfocada en fuerza.",
+      "coachId": 2,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:33"
+    },
+    {
+      "id": "6010",
+      "usuarioId": "4",
+      "tituloClase": "Fuerza Full Body",
+      "descripcion": "Rutina de cuerpo completo enfocada en fuerza.",
+      "coachId": 2,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:34"
+    },
+    {
+      "id": "40ef",
+      "usuarioId": "4",
+      "tituloClase": "Fuerza Full Body",
+      "descripcion": "Rutina de cuerpo completo enfocada en fuerza.",
+      "coachId": 2,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:34"
+    },
+    {
+      "id": "70a2",
+      "usuarioId": "4",
+      "tituloClase": "Movilidad & Core",
+      "descripcion": "Trabajo de movilidad articular y zona media.",
+      "coachId": 1,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:35"
+    },
+    {
+      "id": "28ee",
+      "usuarioId": "4",
+      "tituloClase": "Movilidad & Core",
+      "descripcion": "Trabajo de movilidad articular y zona media.",
+      "coachId": 1,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:35"
+    },
+    {
+      "id": "ae52",
+      "usuarioId": "4",
+      "tituloClase": "Movilidad & Core",
+      "descripcion": "Trabajo de movilidad articular y zona media.",
+      "coachId": 1,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 10:28:35"
+    },
+    {
+      "id": "494e",
+      "usuarioId": "8385",
+      "tituloClase": "Movilidad & Core",
+      "descripcion": "Trabajo de movilidad articular y zona media.",
+      "coachId": 1,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 13:14:27"
+    },
+    {
+      "id": "0ed3",
+      "usuarioId": "8385",
+      "tituloClase": "HIIT Mañanero",
+      "descripcion": "Sesión intensa de intervalos para quemar grasa.",
+      "coachId": 1,
+      "metodoPago": "tarjeta",
+      "estado": "confirmada",
+      "reservadoEl": "1/10/2025, 13:14:37"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+:root{
+  --fondo:#f7f8fa;
+  --card:#ffffff;
+  --borde:#e7e8ec;
+  --texto:#111319;
+  --texto-sec:#6b7280;
+  --primario:#0b0b1a;           /* Botón/Badge oscuro */
+  --focus:#3b82f6;
+  --radio-xl:24px;
+  --radio:16px;
+  --sombra:0 8px 24px rgba(16,24,40,.08);
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;background:var(--fondo);color:var(--texto);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+
+/* ====== Utilidades ====== */
+.grid{display:grid;gap:16px}
+.fila{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.sep{height:1px;background:var(--borde);margin:12px 0}
+
+/* Texto */
+.titulo{font-size:22px;margin:0;font-weight:800}
+.titulo-tarjeta{font-size:20px;margin:0;font-weight:800}
+.titulo-xl{font-size:34px;margin:12px 0;font-weight:900}
+.subtitulo{color:var(--texto-sec);margin:0}
+.texto-suave{color:var(--texto-sec)}
+.texto-mini{color:var(--texto-sec);font-size:12px}
+
+/* Avatar redondo rápido (si lo usás) */
+.avatar{width:38px;height:38px;border-radius:999px;background:#eef0f4;display:block;object-fit:cover}
+
+/* ====== Topbar / Encabezado ====== */
+.encabezado{
+  position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--borde);
+}
+.encabezado > .contenido,
+.encabezado .contenido{
+  max-width:1100px;margin:auto;padding:14px 24px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.marca{display:flex;gap:10px;align-items:center}
+.logo{
+  width:40px;height:40px;border-radius:999px;background:#0b0b1a;color:#fff;
+  display:grid;place-items:center;font-size:18px;box-shadow:var(--sombra);
+}
+.perfil{display:flex;gap:10px;align-items:center}
+.perfil .circulo{
+  width:40px;height:40px;border-radius:999px;background:#eef0f4;
+  display:grid;place-items:center;font-weight:700;color:#374151;
+}
+
+/* ====== Contenedores principales ====== */
+.pagina{max-width:1100px;margin:auto;padding:24px}
+.card{
+  background:var(--card);border:1px solid var(--borde);
+  border-radius:var(--radio-xl);padding:22px;box-shadow:var(--sombra);
+}
+.card--suave{box-shadow:none}
+
+/* ====== Pestañas (chips dentro de un contenedor redondo) ====== */
+.pestanias{
+  display:flex;gap:6px;background:#eff0f3;padding:6px;border-radius:999px;width:max-content;
+  border:1px solid var(--borde);
+}
+.chip{
+  padding:10px 20px;border-radius:999px;font-weight:800;color:#111;background:transparent;border:0;cursor:pointer;
+}
+.chip.activa{background:#fff;box-shadow:var(--sombra)}
+
+/* ====== Tarjetas de lista (reservas / clases) ====== */
+.tarjeta{
+  background:#fff;border:1px solid var(--borde);
+  border-radius:22px;padding:20px;box-shadow:var(--sombra);
+}
+.etiqueta{
+  display:inline-block;padding:6px 10px;border-radius:999px;
+  font-size:12px;font-weight:800;background:var(--primario);color:#fff;
+}
+.etiqueta.estado-pendiente{opacity:.85}
+.etiqueta.estado-confirmada{opacity:1}
+
+/* ====== Inputs y formularios (Login/Registro) ====== */
+.form{display:grid;gap:10px}
+.label{font-size:14px;color:var(--texto-sec);margin:2px 4px}
+.input{
+  width:100%;padding:14px 16px;border:1px solid var(--borde);
+  background:#f3f4f6;border-radius:14px;outline:none;transition:.15s;
+}
+.input:focus{border-color:var(--focus);background:#fff;box-shadow:0 0 0 4px rgba(59,130,246,.12)}
+.mensaje{
+  padding:10px 12px;border-radius:12px;border:1px solid var(--borde);background:#fff;color:#111;
+}
+.mensaje.error{border-color:#fecaca;background:#fff1f2;color:#991b1b}
+.mensaje.ok{border-color:#bbf7d0;background:#f0fdf4;color:#14532d}
+
+/* ====== Botones ====== */
+.btn{
+  border:0;border-radius:14px;padding:14px 18px;font-weight:800;cursor:pointer;transition:.2s;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn.primario{background:var(--primario);color:#fff;box-shadow:var(--sombra);width:100%}
+.btn.fino{background:#fff;border:1px solid var(--borde)}
+.btn.fino:hover{background:#f9fafb}
+
+/* ====== Secciones tipo “hero” (bienvenida) ====== */
+.hero{padding:26px 0}
+
+/* ====== Métricas del panel del coach ====== */
+.metricas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.metrica{
+  background:#fff;border:1px solid var(--borde);border-radius:18px;padding:18px;
+}
+.metrica .titulo-mini{color:var(--texto-sec);font-weight:600}
+.metrica .valor{font-size:26px;font-weight:900;margin-top:6px}
