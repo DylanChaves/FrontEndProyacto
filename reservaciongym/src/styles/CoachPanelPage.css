@@ -1,12 +1,19 @@
+/* Coincide con CoachPanelPage.jsx (contenedor, caja, mensaje, grid) */
 .contenedor{ max-width:1140px; margin:0 auto; padding:24px; }
 .caja{
-  background:#fff; border:1px solid var(--borde);
-  border-radius: var(--radio-xl); box-shadow:var(--sombra);
-  padding:22px;
+  background:#ffffff; border:1px solid #e6e8ee; border-radius:20px;
+  box-shadow:0 10px 26px rgba(16,24,40,.06); padding:18px;
 }
 
-/* Mensajes y lista */
-.mensaje{ font-size:14px; }
-.mensaje.error{ color:#b91c1c; font-weight:600; }
+.mensaje{
+  padding:12px 14px; border-radius:12px; border:1px solid #e6e8ee;
+  background:#f9fafb; color:#111827; margin-bottom:12px; font-weight:700;
+}
+.mensaje.error{
+  background:#fee2e2; border-color:#fecaca; color:#991b1b;
+}
 
-.caja .grid{ display:grid; gap:16px; grid-template-columns:1fr; }
+.grid{
+  display:grid; gap:16px;
+  grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+}

@@ -1,29 +1,48 @@
-/* Contenedor general de la pantalla */
-.contenedor{ max-width:1040px; margin:0 auto; padding:24px; }
-
-/* Caja central */
+/* Coincide con LoginRegistroPage.jsx (contenedor, caja, pestanias/chip, mensaje, formulario, btn primario) */
+.contenedor{
+  width:min(560px, 92vw); margin:40px auto; padding:0;
+}
 .caja{
-  background:#fff; border:1px solid var(--borde);
-  border-radius: var(--radio-xl); box-shadow: var(--sombra);
-  padding:24px; width:min(560px, 92vw); margin:24px auto;
+  background:#ffffff; border:1px solid #e6e8ee; border-radius:24px;
+  box-shadow:0 12px 28px rgba(16,24,40,.06); padding:24px;
 }
 
-/* Tabs de login/registro (reusa las clases del componente) */
-.pestanias{ display:flex; gap:8px; background:#f0f1f4; padding:6px; border-radius:999px; margin-bottom:14px; }
-.chip{ padding:10px 16px; border-radius:999px; font-weight:700; color:var(--texto-sec); border:1px solid transparent; }
-.chip.activa{ background:#fff; color:var(--texto); box-shadow:var(--sombra); border-color:var(--borde); }
+/* Pestañas de login/registro */
+.pestanias{
+  display:flex; gap:8px; background:#edeff4; padding:6px; border-radius:9999px;
+  margin-bottom:14px;
+}
+.chip{
+  flex:1; text-align:center; padding:12px 14px; border-radius:9999px;
+  font-weight:800; color:#6b7280; border:2px solid transparent; cursor:pointer;
+  background:transparent; transition:.15s;
+}
+.chip.activa{
+  background:#fff; color:#111827; border-color:#e7e9f2; box-shadow:0 1px 0 rgba(16,24,40,.04);
+}
+
+/* Mensajes */
+.mensaje{
+  padding:12px 14px; border-radius:12px; border:1px solid #e6e8ee;
+  background:#f9fafb; color:#111827; margin-bottom:12px; font-weight:700;
+}
+.mensaje.error{ background:#fee2e2; border-color:#fecaca; color:#991b1b; }
 
 /* Formulario */
-.formulario{ display:grid; gap:12px; }
-.formulario label{ font-size:14px; }
+.formulario{ display:grid; gap:10px; }
+.formulario label{ font-size:14px; color:#111827; }
 .formulario input{
   width:100%; padding:14px 16px; border-radius:14px;
-  border:1px solid var(--borde); background:#f0f1f4; outline:none;
+  border:1px solid #e6e8ee; background:#f1f2f5; outline:none;
 }
 .formulario input:focus{
-  background:#fff; border-color:#cfd5e3; box-shadow:0 0 0 4px rgba(17,24,39,.06);
+  background:#ffffff; border-color:#cfd5e3; box-shadow:0 0 0 4px rgba(17,24,39,.06);
 }
 
-/* Mensajes inline */
-.mensaje{ font-size:14px; margin-top:4px; }
-.mensaje.error{ color:#b91c1c; font-weight:600; }
+/* Botón principal */
+.btn.primario{
+  width:100%; padding:14px 18px; border:none; cursor:pointer;
+  background:#0b0b19; color:#ffffff; font-weight:900;
+  border-radius:14px; letter-spacing:.01em;
+}
+.btn.primario:hover{ background:#0f0f25; }

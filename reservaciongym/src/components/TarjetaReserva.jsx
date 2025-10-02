@@ -1,5 +1,5 @@
 import React from 'react'
-import "../styles/TarjetaReserva.css";
+/* import "../styles/TarjetaReserva.css"; */
 
 function TarjetaReserva({ reserva }) {
   return (
@@ -14,9 +14,9 @@ function TarjetaReserva({ reserva }) {
       <p className="texto-suave">{reserva.descripcion}</p>
       <div className="fila">
         <span>👤 {reserva.coachNombre}</span>
-        <span>🗓 {reserva.fechaTexto}</span>
-        <span>⏱ {reserva.hora} ({reserva.duracion} min)</span>
-        <span>💳 {reserva.metodoPago} - ₡{reserva.monto}</span>
+        <span>🗓{reserva.fechaTexto}</span>
+        <span>⏱ {reserva.hora} ({reserva.duracion} 1h)</span>
+        <span>Metodo pago💳 {reserva.metodoPago} - ₡{reserva.monto}</span>
       </div>
       {reserva.reservadoEl && (
         <p className="texto-mini">Reservado el {reserva.reservadoEl}</p>

@@ -1,21 +1,21 @@
 export async function obtenerCoachPorUsuarioId(usuarioId) {
-  // usuarioId puede venir como número o string -> lo normalizamos a número
+ 
   const usuarioIdNum = Number(usuarioId);
   const resp = await fetch(`http://localhost:3001/coaches?usuarioId=${usuarioIdNum}`);
   if (!resp.ok) throw new Error(`HTTP ${resp.status} en /coaches?usuarioId=${usuarioIdNum}`);
 
   const lista = await resp.json();
-  // Si no hay coach registrado para ese usuario => 404 lógico de negocio
+  
   if (!lista.length) throw new Error("No se encontró coach para este usuario");
-  // Devolvemos el primer match: { id: "1" | "2", usuarioId: 2|3, ... }
+  
   return lista[0];
 }
 
-// 2) Construye el resumen agregando clases + reservas del coach (robusto y real)
+
 export async function obtenerResumenCoachPorUsuario(usuarioId) {
   const coach = await obtenerCoachPorUsuarioId(usuarioId);
-  // coach.id viene como string "1"/"2" en tu db.json actual
-  const coachId = coach.id; // lo dejamos como string para el filtro
+
+  const coachId = coach.id; 
 
   const [clasesResp, reservasResp] = await Promise.all([
     fetch(`http://localhost:3001/clases?coachId=${coachId}`),
@@ -36,4 +36,93 @@ export async function obtenerResumenCoachPorUsuario(usuarioId) {
   const tarjeta = ingresos - efectivo;
 
   return { totalClases, totalReservas, ingresos, efectivo, tarjeta, coach };
+}
+// Listar usuarios por rol (ej: "coach")
+export async function listarUsuariosPorRol(rol) {
+  try {
+    const resp = await fetch(`http://localhost:3001/usuarios?rol=${encodeURIComponent(rol)}`);
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    return await resp.json();
+  } catch (error) {
+    console.error("No se pudieron obtener usuarios por rol", error);
+    throw error;
+  }
+}
+
+// Listar coaches
+export async function listarCoaches() {
+  try {
+    const resp = await fetch(`http://localhost:3001/coaches`);
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    return await resp.json();
+  } catch (error) {
+    console.error("No se pudieron obtener coaches", error);
+    throw error;
+  }
+}
+
+// Crear coach
+export async function crearCoach(nuevo) {
+  try {
+    const payload = {
+      usuarioId: Number(nuevo.usuarioId),
+      nombre: (nuevo.nombre ?? "").trim(),
+      email: (nuevo.email ?? "").trim(),
+      especialidad: (nuevo.especialidad ?? "").trim(),
+      experiencia_anios: Number(nuevo.experiencia_anios ?? 0),
+      valoracion_promedio: Number(nuevo.valoracion_promedio ?? 0)
+    };
+
+    const resp = await fetch(`http://localhost:3001/coaches`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+
+    return await resp.json();
+  } catch (error) {
+    console.error("No se pudo crear el coach", error);
+    throw error;
+  }
+}
+export async function crearCoachNuevo(datos) {
+  try {
+    const payload = {
+      usuario: (datos.usuario ?? "").trim(),
+      email: (datos.email ?? "").trim(),
+      contrasena: (datos.contrasena ?? "coach123").trim(),
+      telefono: (datos.telefono ?? "").trim(),
+      rol: "coach"
+    };
+
+    const resp = await fetch("http://localhost:3001/usuarios", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    return await resp.json();
+  } catch (error) {
+    console.error("No se pudo crear el coach", error);
+    throw error;
+  }
+}
+
+// Actualizar el rol de un usuario existente a "coach"
+export async function actualizarRolCoach(idUsuario) {
+  try {
+    const resp = await fetch(`http://localhost:3001/usuarios/${idUsuario}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ rol: "coach" })
+    });
+
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    return await resp.json();
+  } catch (error) {
+    console.error("No se pudo actualizar el rol del usuario a coach", error);
+    throw error;
+  }
 }

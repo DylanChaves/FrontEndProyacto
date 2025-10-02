@@ -1,6 +1,6 @@
 import React from 'react'
 import { useSesion } from "../context/SesionContext.jsx";
-import "../styles/Header.css";
+/* import "../styles/Header.css"; */
 
 function Header({ titulo = "FitGym", subtitulo = "Sistema de Reservaciones" }) {
   const { usuario, cerrar } = useSesion();

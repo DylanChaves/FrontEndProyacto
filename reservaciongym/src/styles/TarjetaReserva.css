@@ -1,22 +1,18 @@
+/* Coincide con TarjetaReserva.jsx (tarjeta, fila, titulo-tarjeta, etiqueta, estados, texto-mini) */
 .tarjeta{
-  background:#fff; border:1px solid var(--borde);
-  border-radius:18px; box-shadow:var(--sombra);
-  padding:18px; display:grid; gap:10px;
+  background:#ffffff; border:1px solid #e6e8ee;
+  border-radius:24px; box-shadow:0 12px 28px rgba(16,24,40,.06);
+  padding:22px; display:grid; gap:10px;
 }
+.fila{ display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.titulo-tarjeta{ font-weight:800; font-size:20px; margin:0; }
 
-.titulo-tarjeta{ margin:0; font-weight:800; font-size:20px; }
-
-.fila{
-  display:flex; flex-wrap:wrap; gap:16px;
-  align-items:center; justify-content:space-between;
-  color:var(--texto-sec); font-weight:600;
-}
+.texto-suave{ color:#6b7280; }
+.texto-mini{ color:#6b7280; font-size:12px; }
 
 .etiqueta{
-  display:inline-block; padding:6px 10px;
-  border-radius:12px; font-weight:700; font-size:12px;
+  display:inline-block; padding:6px 10px; border-radius:12px;
+  font-size:12px; font-weight:800; border:1px solid #e6e8ee;
 }
-.estado-confirmada{ background:var(--primario); color:#fff; }
-.estado-pendiente{ background:#eef0f5; color:#111; }
-
-.texto-mini{ color:var(--texto-sec); font-size:12px; margin-top:6px; }
+.estado-confirmada{ background:#0b0b19; color:#fff; border-color:#0b0b19; }
+.estado-pendiente{ background:#f3f4f6; color:#111827; }

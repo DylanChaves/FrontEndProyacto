@@ -67,6 +67,15 @@
       "especialidad": "Fuerza e Hipertrofia",
       "experiencia_anios": 7,
       "valoracion_promedio": 4.6
+    },
+    {
+      "id": "3665",
+      "usuarioId": 2,
+      "nombre": "pepe",
+      "email": "pepe@gmail.com",
+      "especialidad": "cardio dance",
+      "experiencia_anios": 2,
+      "valoracion_promedio": 5
     }
   ],
   "clases": [
@@ -113,6 +122,18 @@
       "ocupados": 9,
       "coachId": 2,
       "lugar": "Sala B"
+    },
+    {
+      "id": "d9ed",
+      "titulo": "cardio",
+      "descripcion": "clase vailable",
+      "fecha": "2025-10-09",
+      "inicio": "2025-10-09T15:01:00.000Z",
+      "fin": "2025-10-09T15:01:00.000Z",
+      "cupo": 5,
+      "ocupados": 0,
+      "coachId": 1,
+      "lugar": "gym"
     }
   ],
   "reservas": [

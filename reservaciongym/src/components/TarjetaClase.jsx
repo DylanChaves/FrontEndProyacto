@@ -1,8 +1,9 @@
 import React from 'react'
 import { actualizarCupo } from "../services/clasesService.jsx";
-import "../styles/TarjetaClase.css";
+/* import "../styles/TarjetaClase.css"; */
 
 function TarjetaClase({ clase, onReservar }) {
+  
   return (
     <div>
          <article className="tarjeta">
@@ -10,8 +11,8 @@ function TarjetaClase({ clase, onReservar }) {
       <p className="texto-suave">{clase.descripcion}</p>
       <div className="fila">
         <span>🗓 {formatearFecha(clase.fecha)}</span>
-        <span>⏱ {clase.hora} ({clase.duracion} min)</span>
-        <span>💳 ₡{clase.precio}</span>
+        <span>⏱ 1h{clase.hora} ({clase.duracion} min)</span>
+        <span>Efectivo ₡2000{clase.precio}</span>
       </div>
       <div className="fila">
         <span>Coach: <strong>{clase.coachNombre}</strong></span>

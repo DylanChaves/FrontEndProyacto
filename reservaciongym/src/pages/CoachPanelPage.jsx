@@ -7,7 +7,7 @@ import TarjetaReserva from "../components/TarjetaReserva.jsx";
 import { obtenerResumenCoachPorUsuario } from "../services/usuariosService.jsx";
 import { obtenerReservasPorCoach } from "../services/reservasService.jsx";
 import { useSesion } from "../context/SesionContext.jsx";
-import "../styles/PanelCoachResumen.css";
+/* import "../styles/CoachPanelPage.css"; */
 
 function CoachPanelPage() {
   const { usuario } = useSesion();

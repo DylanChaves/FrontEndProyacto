@@ -1,0 +1,48 @@
+/* Coincide con Pestañas.jsx (pestanias, chip, .activa) */
+.pestanias{
+  display:inline-flex;
+  gap:8px;
+  background:#edeff4;
+  padding:6px;
+  border-radius:9999px;
+}
+
+.chip{
+  padding:10px 16px;
+  border-radius:9999px;
+  font-weight:700;
+  color:#6b7280;
+  background:transparent;
+  border:2px solid transparent;
+  cursor:pointer;
+  transition:.15s;
+}
+
+.chip.activa{
+  background:#ffffff;
+  color:#111827;
+  border-color:#e7e9f2;
+  box-shadow:0 1px 0 rgba(16,24,40,.04);
+}
+
+/* ===== Alias sin 'composes' =====
+   Si en el JSX quedó "pestania" en lugar de "chip",
+   duplicamos las reglas para que funcione igual.
+*/
+.pestania{
+  padding:10px 16px;
+  border-radius:9999px;
+  font-weight:700;
+  color:#6b7280;
+  background:transparent;
+  border:2px solid transparent;
+  cursor:pointer;
+  transition:.15s;
+}
+
+.pestania.activa{
+  background:#ffffff;
+  color:#111827;
+  border-color:#e7e9f2;
+  box-shadow:0 1px 0 rgba(16,24,40,.04);
+}

@@ -1,25 +1,38 @@
+/* Header según las clases usadas en Header.jsx */
 .encabezado{
-  background: var(--card);
-  border-bottom: 1px solid var(--borde);
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 12px 20px;
-  display: flex; align-items: center; gap: 14px;
+  background:#ffffff;
+  border-bottom:1px solid #e6e8ee;
+}
+.encabezado > .marca{
+  max-width:1140px;
+  margin:0 auto;
+  padding:14px 22px;
+  display:flex; align-items:center; gap:14px; justify-content:space-between;
 }
 
-.marca{ display:flex; align-items:center; gap:12px; }
+/* Marca izquierda */
+.marca{ display:flex; align-items:center; gap:14px; }
 .logo{
   width:36px; height:36px; border-radius:50%;
-  background: var(--primario); color:#fff;
-  display:grid; place-items:center; font-weight:800;
+  background:#0b0b19; color:#fff; display:grid; place-items:center;
+  font-weight:900;
 }
+.titulo{ margin:0; font-weight:900; letter-spacing:-.02em; }
+.subtitulo{ margin:0; color:#6b7280; }
 
-.titulo{ margin:0; font-weight:800; font-size:22px; letter-spacing:-.01em; }
-.subtitulo{ margin:0; color:var(--texto-sec); }
-
-.usuario-box{ margin-left:auto; display:flex; align-items:center; gap:12px; }
+/* Usuario a la derecha */
+.usuario-box{ display:flex; align-items:center; gap:12px; }
 .avatar{
-  width:40px; height:40px; border-radius:50%;
-  background:#eef0f5; display:grid; place-items:center; font-weight:800;
+  width:42px; height:42px; border-radius:50%; background:#eef0f5;
+  display:grid; place-items:center; color:#111827; font-weight:700;
 }
 .datos{ display:grid; line-height:1.1; }
+.texto-suave{ color:#6b7280; font-size:14px; }
+
+/* Botón salir */
+.btn{
+  display:inline-flex; align-items:center; gap:8px;
+  padding:10px 14px; border-radius:12px; border:1px solid #e6e8ee;
+  background:#fff; cursor:pointer; transition:.15s; font-weight:700;
+}
+.btn:hover{ background:#f9fafb }

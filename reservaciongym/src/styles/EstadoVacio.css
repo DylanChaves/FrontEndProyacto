@@ -1,9 +1,5 @@
+/* Coincide con EstadoVacio.jsx (vacio, icono) */
 .vacio{
-  text-align:center; padding:48px 12px;
-  color:var(--texto-sec);
+  color:#6b7280; text-align:center; padding:60px 0; font-weight:600;
 }
-.vacio .icono{
-  width:64px; height:64px; border-radius:50%;
-  background:#eef0f5; display:grid; place-items:center;
-  margin:0 auto 10px; font-size:28px;
-}
+.vacio .icono{ font-size:42px; margin-bottom:8px; }

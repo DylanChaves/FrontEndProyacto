@@ -1,5 +1,5 @@
 import React from 'react'
-import "../styles/PanelCoachResumen.css";
+/* import "../styles/PanelCoachResumen.css"; */
 
 function PanelCoachResumen({ resumen }) {
   return (
