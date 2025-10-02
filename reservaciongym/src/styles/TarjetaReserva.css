@@ -1,0 +1,22 @@
+.tarjeta{
+  background:#fff; border:1px solid var(--borde);
+  border-radius:18px; box-shadow:var(--sombra);
+  padding:18px; display:grid; gap:10px;
+}
+
+.titulo-tarjeta{ margin:0; font-weight:800; font-size:20px; }
+
+.fila{
+  display:flex; flex-wrap:wrap; gap:16px;
+  align-items:center; justify-content:space-between;
+  color:var(--texto-sec); font-weight:600;
+}
+
+.etiqueta{
+  display:inline-block; padding:6px 10px;
+  border-radius:12px; font-weight:700; font-size:12px;
+}
+.estado-confirmada{ background:var(--primario); color:#fff; }
+.estado-pendiente{ background:#eef0f5; color:#111; }
+
+.texto-mini{ color:var(--texto-sec); font-size:12px; margin-top:6px; }

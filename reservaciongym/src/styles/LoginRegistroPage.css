@@ -1,0 +1,29 @@
+/* Contenedor general de la pantalla */
+.contenedor{ max-width:1040px; margin:0 auto; padding:24px; }
+
+/* Caja central */
+.caja{
+  background:#fff; border:1px solid var(--borde);
+  border-radius: var(--radio-xl); box-shadow: var(--sombra);
+  padding:24px; width:min(560px, 92vw); margin:24px auto;
+}
+
+/* Tabs de login/registro (reusa las clases del componente) */
+.pestanias{ display:flex; gap:8px; background:#f0f1f4; padding:6px; border-radius:999px; margin-bottom:14px; }
+.chip{ padding:10px 16px; border-radius:999px; font-weight:700; color:var(--texto-sec); border:1px solid transparent; }
+.chip.activa{ background:#fff; color:var(--texto); box-shadow:var(--sombra); border-color:var(--borde); }
+
+/* Formulario */
+.formulario{ display:grid; gap:12px; }
+.formulario label{ font-size:14px; }
+.formulario input{
+  width:100%; padding:14px 16px; border-radius:14px;
+  border:1px solid var(--borde); background:#f0f1f4; outline:none;
+}
+.formulario input:focus{
+  background:#fff; border-color:#cfd5e3; box-shadow:0 0 0 4px rgba(17,24,39,.06);
+}
+
+/* Mensajes inline */
+.mensaje{ font-size:14px; margin-top:4px; }
+.mensaje.error{ color:#b91c1c; font-weight:600; }

@@ -1,4 +1,5 @@
 import React from 'react'
+import "../styles/Pestañas.css";
 
 function Pestañas({ pestaña, onCambiar, opciones }) {
   return (

@@ -3,7 +3,7 @@ import Encabezado from "../components/Header.jsx";
 import { registrar, iniciarSesion } from "../services/authService.jsx";
 import { useNavigate } from "react-router-dom";
 import { useSesion } from "../context/SesionContext.jsx";
-
+import "../styles/LoginRegistroPage.css";
 
 function LoginRegistroPage() {
 

@@ -1,5 +1,6 @@
 import React from 'react'
 import { actualizarCupo } from "../services/clasesService.jsx";
+import "../styles/TarjetaClase.css";
 
 function TarjetaClase({ clase, onReservar }) {
   return (

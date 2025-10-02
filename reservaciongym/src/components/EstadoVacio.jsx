@@ -1,4 +1,5 @@
 import React from 'react'
+import "../styles/EstadoVacio.css";
 
 function EstadoVacio({ texto = "No hay elementos para mostrar." }) {
   return (

@@ -1,0 +1,12 @@
+.tarjeta{
+  background:#fff; border:1px solid var(--borde);
+  border-radius:18px; box-shadow:var(--sombra);
+  padding:18px; display:grid; gap:10px;
+}
+
+.titulo-tarjeta{ margin:0; font-weight:800; font-size:20px; }
+
+.fila{
+  display:flex; flex-wrap:wrap; gap:16px;
+  color:var(--texto-sec); font-weight:600;
+}

@@ -1,0 +1,25 @@
+.encabezado{
+  background: var(--card);
+  border-bottom: 1px solid var(--borde);
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex; align-items: center; gap: 14px;
+}
+
+.marca{ display:flex; align-items:center; gap:12px; }
+.logo{
+  width:36px; height:36px; border-radius:50%;
+  background: var(--primario); color:#fff;
+  display:grid; place-items:center; font-weight:800;
+}
+
+.titulo{ margin:0; font-weight:800; font-size:22px; letter-spacing:-.01em; }
+.subtitulo{ margin:0; color:var(--texto-sec); }
+
+.usuario-box{ margin-left:auto; display:flex; align-items:center; gap:12px; }
+.avatar{
+  width:40px; height:40px; border-radius:50%;
+  background:#eef0f5; display:grid; place-items:center; font-weight:800;
+}
+.datos{ display:grid; line-height:1.1; }

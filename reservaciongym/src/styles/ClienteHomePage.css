@@ -1,0 +1,11 @@
+.contenedor{ max-width:1140px; margin:0 auto; padding:24px; }
+.caja{
+  background:#fff; border:1px solid var(--borde);
+  border-radius: var(--radio-xl); box-shadow:var(--sombra);
+  padding:22px;
+}
+
+/* Grid de tarjetas (clases o reservas) */
+.caja .grid{ display:grid; gap:16px; grid-template-columns:1fr; }
+@media (min-width:680px){ .caja .grid{ grid-template-columns:repeat(2,1fr); } }
+@media (min-width:1024px){ .caja .grid{ grid-template-columns:repeat(3,1fr); } }

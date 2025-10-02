@@ -7,7 +7,7 @@ import TarjetaReserva from "../components/TarjetaReserva.jsx";
 import { listarClases } from "../services/clasesService.jsx";
 import { reservarClase, obtenerMisReservas } from "../services/reservasService.jsx";
 import { useSesion } from "../context/SesionContext.jsx";
-
+import "../styles/ClienteHomePage.css";
 
 function ClienteHomePage() {
    const [pestaniaActiva, setPestaniaActiva] = useState("Clases Disponibles");

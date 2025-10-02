@@ -1,0 +1,17 @@
+.pestanias{
+  display:inline-flex; gap:8px;
+  background:#f0f1f4; padding:6px;
+  border-radius:999px;
+}
+
+.chip{
+  padding:10px 16px; border-radius:999px;
+  border:1px solid transparent;
+  background:transparent; cursor:pointer;
+  font-weight:700; color:var(--texto-sec);
+  transition:.15s;
+}
+.chip.activa{
+  background:#fff; color:var(--texto);
+  box-shadow: var(--sombra); border-color: var(--borde);
+}

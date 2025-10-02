@@ -1,0 +1,9 @@
+.vacio{
+  text-align:center; padding:48px 12px;
+  color:var(--texto-sec);
+}
+.vacio .icono{
+  width:64px; height:64px; border-radius:50%;
+  background:#eef0f5; display:grid; place-items:center;
+  margin:0 auto 10px; font-size:28px;
+}

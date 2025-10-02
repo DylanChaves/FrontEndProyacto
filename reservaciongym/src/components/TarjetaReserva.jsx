@@ -1,4 +1,5 @@
 import React from 'react'
+import "../styles/TarjetaReserva.css";
 
 function TarjetaReserva({ reserva }) {
   return (

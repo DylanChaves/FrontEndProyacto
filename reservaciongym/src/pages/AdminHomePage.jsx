@@ -4,7 +4,7 @@ import Pestañas from "../components/Pestañas.jsx";
 import EstadoVacio from "../components/EstadoVacio.jsx";
 import TarjetaReserva from "../components/TarjetaReserva.jsx";
 import { obtenerReservas } from "../services/reservasService.jsx";
-
+import "../styles/AdminHomePage.css";
 
 function AdminHomePage() {
  
@@ -19,6 +19,7 @@ const [reservas, setReservas] = useState([]);
     }, []);
 
   return (
+
    <div className="contenedor">
       <Encabezado />
       <div className="caja">
